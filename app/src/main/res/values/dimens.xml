@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="tamaniologo">250dp</dimen>
+    <dimen name="tamaniologotb">80dp</dimen>
+
+    <!-- TopBar -->
+    <dimen name="topbar_height">60dp</dimen>
+    <dimen name="topbar_icon_size">40dp</dimen>
+    <dimen name="topbar_logo_height">60dp</dimen>
+    <dimen name="topbar_title_size">18sp</dimen>
+    <dimen name="topbar_elevation">4dp</dimen>
+    <dimen name="topbar_horizontal_padding">8dp</dimen>
+
+    <!-- Cards -->
+    <dimen name="card_corner_radius">16dp</dimen>
+    <dimen name="card_elevation">3dp</dimen>
+    <dimen name="card_margin">12dp</dimen>
+
+    <!-- Typography -->
+    <dimen name="text_title_large">22sp</dimen>
+    <dimen name="text_title">18sp</dimen>
+    <dimen name="text_body">15sp</dimen>
+    <dimen name="text_caption">13sp</dimen>
+
+    <!-- Spacing -->
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+</resources>

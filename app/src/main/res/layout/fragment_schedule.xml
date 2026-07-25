@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/colorBackground"
+    tools:context=".view.ui.fragments.ScheduleFragment">
+
+    <!-- TOP BAR -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/topbar_height"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@color/colorTopBar"
+        android:elevation="@dimen/topbar_elevation"
+        android:paddingStart="@dimen/topbar_horizontal_padding"
+        android:paddingEnd="@dimen/topbar_horizontal_padding">
+
+        <ImageButton
+            android:id="@+id/ibScheduleMenu"
+            android:layout_width="@dimen/topbar_icon_size"
+            android:layout_height="@dimen/topbar_icon_size"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_menu"
+            app:tint="@color/colorPrimary"
+            android:contentDescription="Menú" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Cronograma"
+            android:textColor="@color/colorTextPrimary"
+            android:textSize="@dimen/topbar_title_size"
+            android:textStyle="bold"
+            tools:ignore="HardcodedText"/>
+
+        <ImageButton
+            android:id="@+id/ibScheduleFilter"
+            android:layout_width="@dimen/topbar_icon_size"
+            android:layout_height="@dimen/topbar_icon_size"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_filter"
+            app:tint="@color/colorPrimary"
+            android:contentDescription="Filtrar" />
+    </LinearLayout>
+
+    <!-- CONTENIDO -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvSchedule"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:paddingTop="@dimen/spacing_sm"
+            android:paddingBottom="@dimen/spacing_sm"
+            android:paddingStart="@dimen/spacing_md"
+            android:paddingEnd="@dimen/spacing_md"
+            android:clipToPadding="false"/>
+
+        <RelativeLayout
+            android:id="@+id/rlBase"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@color/colorBackground"
+                android:alpha="0.85"/>
+
+            <ProgressBar
+                android:id="@+id/pbSchedule"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:indeterminateTint="@color/colorPrimary"/>
+        </RelativeLayout>
+    </FrameLayout>
+
+</LinearLayout>

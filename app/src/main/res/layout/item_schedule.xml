@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="4dp"
+    android:layout_marginBottom="2dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@color/colorSurface"
+        android:paddingVertical="14dp"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:gravity="top">
+
+        <!-- COLUMNA DE HORA -->
+        <LinearLayout
+            android:layout_width="54dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="end">
+
+            <TextView
+                android:id="@+id/tvItemScheduleHour"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="09:00"
+                android:textColor="@color/colorPrimary"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:gravity="end"
+                tools:ignore="HardcodedText"
+                xmlns:tools="http://schemas.android.com/tools"/>
+
+            <TextView
+                android:id="@+id/tvItemScheduleAMPM"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="A.M."
+                android:textColor="@color/colorTextSecondary"
+                android:textSize="11sp"
+                android:gravity="end"
+                tools:ignore="HardcodedText"
+                xmlns:tools="http://schemas.android.com/tools"/>
+        </LinearLayout>
+
+        <!-- DIVISOR VERTICAL -->
+        <View
+            android:layout_width="1dp"
+            android:layout_height="match_parent"
+            android:layout_marginHorizontal="12dp"
+            android:layout_marginTop="4dp"
+            android:background="@color/colorPrimaryLight"
+            android:alpha="0.3"/>
+
+        <!-- COLUMNA DE INFORMACIÓN -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvItemScheduleName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Keynote: El futuro del Desarrollo Móvil"
+                android:textColor="@color/colorTextPrimary"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                tools:ignore="HardcodedText"
+                xmlns:tools="http://schemas.android.com/tools"/>
+
+            <TextView
+                android:id="@+id/tvItemScheduleSpeaker"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:text="María Gonzáles"
+                android:textColor="@color/colorTextSecondary"
+                android:textSize="13sp"
+                tools:ignore="HardcodedText"
+                xmlns:tools="http://schemas.android.com/tools"/>
+
+            <TextView
+                android:id="@+id/tvItemScheduleTag"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="Auditorio Principal"
+                android:textColor="@color/colorPrimary"
+                android:textSize="12sp"
+                android:paddingHorizontal="8dp"
+                android:paddingVertical="3dp"
+                android:background="@drawable/shape_lugar"
+                tools:ignore="HardcodedText"
+                xmlns:tools="http://schemas.android.com/tools"/>
+        </LinearLayout>
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

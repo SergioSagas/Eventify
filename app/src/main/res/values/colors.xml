@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Paleta principal unificada -->
+    <color name="colorPrimary">#1D4ED8</color>
+    <color name="colorPrimaryDark">#1E3A8A</color>
+    <color name="colorPrimaryLight">#3B82F6</color>
+    <color name="colorAccent">#6366F1</color>
+
+    <!-- Superficies -->
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorBackground">#F5F7FA</color>
+    <color name="colorTopBar">#FFFFFF</color>
+
+    <!-- Texto -->
+    <color name="colorTextPrimary">#111827</color>
+    <color name="colorTextSecondary">#6B7280</color>
+    <color name="colorTextHint">#9CA3AF</color>
+
+    <!-- Banner gradient -->
+    <color name="colorBannerStart">#1D4ED8</color>
+    <color name="colorBannerEnd">#6366F1</color>
+
+    <!-- Alias legacy para compatibilidad -->
+    <color name="ColorPrimary">#1D4ED8</color>
+    <color name="ColorPrimaryDark">#1E3A8A</color>
+    <color name="ColorPrimaryDark2">#3A1018</color>
+    <color name="ColorAccent">#6366F1</color>
+
+    <!-- Bottom nav -->
+    <color name="colorBottomNavSelected">#1D4ED8</color>
+    <color name="colorBottomNavUnselected">#9CA3AF</color>
+</resources>

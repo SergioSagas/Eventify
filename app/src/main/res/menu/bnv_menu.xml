@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:tools="http://schemas.android.com/tools"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navHomeFragment"
+        android:title="Inicio"
+        android:icon="@drawable/ic_home"
+        tools:ignore="HardcodedText" />
+    <item
+        android:id="@+id/navScheduleFragment"
+        android:title="Cronograma"
+        android:icon="@drawable/ic_schedule"
+        tools:ignore="HardcodedText" />
+    <item
+        android:id="@+id/navSpeakerFragment"
+        android:title="Expositores"
+        android:icon="@drawable/ic_speaker"
+        tools:ignore="HardcodedText" />
+    <item
+        android:id="@+id/navMapFragment"
+        android:title="Mapa"
+        android:icon="@drawable/ic_mapas"
+        tools:ignore="HardcodedText" />
+    <item
+        android:id="@+id/navPreferencesFragment"
+        android:title="Preferencias"
+        android:icon="@drawable/ic_config"
+        tools:ignore="HardcodedText" />
+</menu>
